@@ -89,7 +89,7 @@ User(
 
 * **getRecentSets()** 
     * get a list of the recent GGSets the User has competed in
-    * return Promise<[GGSet](#ggset)[]>
+    * return Promise<[GGSet](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet)[]>
 * **getRankings()** 
     * get a list of the rankings the User has achieved.
     * return Promise<PlayerRank[]>
