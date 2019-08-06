@@ -65,7 +65,7 @@ Tournament(
             * shorthand or tournament slug-name in smashgg
                 * ceo-2016 or function-1-recursion-regional
                 * shorthand: to12 instead of tipped-off-12-presented-by-the-lab-gaming-center
-    * returns Promise<[Tournament]((https://github.com/BrandonCookeDev/smashgg.js/wiki/Tournament)>
+    * returns Promise<[Tournament](https://github.com/BrandonCookeDev/smashgg.js/wiki/Tournament)>
 
 * **async getById(id)**
     * get a tournament object
