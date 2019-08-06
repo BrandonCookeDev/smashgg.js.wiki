@@ -1,6 +1,6 @@
 
 ## StreamQueue
-A StreamQueue is a Queue of [GGSets](#ggset) that are in line to be played on a [Stream](#stream)
+A StreamQueue is a Queue of [GGSets](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet) that are in line to be played on a [Stream](#stream)
 
 ### Constructor
 ```js
@@ -12,16 +12,16 @@ StreamQueue(
 
 ### Properties
 * **stream** 
-    * [Stream](#stream)
+    * [Stream](https://github.com/BrandonCookeDev/smashgg.js/wiki/Stream)
 * **sets** 
-    * [GGSet](#ggset)[]
+    * [GGSet](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet)[]
 
 ### Methods
 * **getStream()**
-    * get the associated [Stream](#stream) object
-    * return [Stream](#stream)
+    * get the associated [Stream](https://github.com/BrandonCookeDev/smashgg.js/wiki/Stream) object
+    * return [Stream](https://github.com/BrandonCookeDev/smashgg.js/wiki/Stream)
 * **getSets()**
     * get a list of GGSets queued to be played on the [Stream](#stream)
-    * return [GGSet](#ggset)[]
+    * return [GGSet](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet)[]
 
 ----
