@@ -75,7 +75,7 @@ Event(
         * eventSlug
             * string
             * smashgg url slug of the event
-    * returns Promise<Event>
+    * returns Promise<[Event](https://github.com/BrandonCookeDev/smashgg.js/wiki/Event)>
 
 * **async getBySlug(slug)**
     * get an event by the full slug path
@@ -84,7 +84,7 @@ Event(
             * string
             * tournament + event all-in-one slug
             * ie. tournament/ceo-2017/event/melee-singles
-    * returns Promise<Event>
+    * returns Promise<[Event](https://github.com/BrandonCookeDev/smashgg.js/wiki/Event)>
 
 * **async getById(id)**
     * get an event by the numeric id
@@ -92,7 +92,7 @@ Event(
         * id
             * number
             * numeric id of the event
-    * returns Promise<Event>
+    * returns Promise<[Event](https://github.com/BrandonCookeDev/smashgg.js/wiki/Event)>
 
 ### Methods
 
@@ -135,52 +135,52 @@ Event(
 #### Aggregations
 * **getPhases()** 
     * gets the Phase objects owned by this Event
-    * returns Promise<Phase[]>
+    * returns Promise<[Phase](https://github.com/BrandonCookeDev/smashgg.js/wiki/Phase)[]>
 * **getPhaseGroups()** 
     * gets the Phase Group that occurred in this event
-    * returns Promise<PhaseGroup[]>
+    * returns Promise<[PhaseGroup](https://github.com/BrandonCookeDev/smashgg.js/wiki/PhaseGroup)[]>
 * **getStandings(options: IStandings.StandingsOptions)**
     * gets the final standings for a given event
     * parameters
         * options
-            * [StandingsOptions](#standingsoptions)
+            * [StandingsOptions](https://github.com/BrandonCookeDev/smashgg.js/wiki/Standings#standingsoptions)
             * series of options for the return set of Standings
-    * returns Promise<[Standings](#standings)[]>
+    * returns Promise<[Standings](https://github.com/BrandonCookeDev/smashgg.js/wiki/Standings)[]>
 * **getEntrants(options: IEntrant.EntrantOptions)** 
     * gets the tournament attendees who competed in this event
     * parameters 
         * options
-            * [EntrantOptions](#entrantoptions)
+            * [EntrantOptions](https://github.com/BrandonCookeDev/smashgg.js/wiki/Entrant#entrantoptions)
             * series of options for the return set of Entrants
-    * returns Promise<[Entrant](#entrant)[]>
+    * returns Promise<[Entrant](https://github.com/BrandonCookeDev/smashgg.js/wiki/Entrant)[]>
 * **getAttendees(options: IAttendee.AttendeeOptions)**
     * gets the tournament attendees who are in this event
     * parameters
         * options
-            * [AttendeeOptions](#attendeeoptions)
+            * [AttendeeOptions](https://github.com/BrandonCookeDev/smashgg.js/wiki/Attendee#attendeeoptions)
             * series of options for the return set of Attendees
-    * returns Promise<[Attendee](#attendee)[]>
+    * returns Promise<[Attendee](https://github.com/BrandonCookeDev/smashgg.js/wiki/Attendee)[]>
 * **getSets(options: IGGSet.SetOptions)**
     * gets the tournament sets that occurred in this event
     * parameters
         * options
-            * [SetOptions](#setoptions)
+            * [SetOptions](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet#setoptions)
             * series of options for the return set of GGSets
-    * returns Promise<[GGSet](#ggset)[]>
+    * returns Promise<[GGSet](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet)[]>
 * **getIncompleteSets(options: IGGSet.SetOptions)**
     * gets the tournament sets in this event that have yet to be completed
     * parameters
         * options
-            * [SetOptions](#setoptions)
+            * [SetOptions](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet#setoptions)
             * series of options for the return set of GGSets
-    * returns Promise<[GGSet](#ggset)[]>
+    * returns Promise<[GGSet](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet)[]>
 * **getCompleteSets(options: IGGSet.SetOptions)**
     * gets the tournament sets in this event that have been completed
     * parameters
         * options
-            * [SetOptions](#setoptions)
+            * [SetOptions](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet#setoptions)
             * series of options for the return set of GGSets
-    * returns Promise<[GGSet](#ggset)[]>
+    * returns Promise<[GGSet](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet)[]>
 * **getSetsXMinutesBack(minutesBack: number, options: IGGSet.SetOptions)**
     * gets the tournament sets in this event that were completed x minutes ago
     * parameters
@@ -188,8 +188,8 @@ Event(
             * number
             * how many minutes ago do you want to search for completed sets
         * options
-            * [SetOptions](#setoptions)
+            * [SetOptions](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet#setoptions)
             * series of options for the return set of GGSets
-    * returns Promise<[GGSet](#ggset)[]> 
+    * returns Promise<[GGSet](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet)[]> 
 
 ----
