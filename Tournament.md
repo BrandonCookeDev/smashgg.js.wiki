@@ -118,7 +118,7 @@ Tournament(
     * returns string | null
 * **getVenue()** 
     * gets the Venue object where this tournament takes place
-    * returns [Venue](#venue)
+    * returns [Venue](https://github.com/BrandonCookeDev/smashgg.js/wiki/Venue)
 * **getVenueName()** 
     * gets the venue name where this tournament takes place
     * returns string | null
@@ -136,7 +136,7 @@ Tournament(
     * returns string | null
 * **getOrganizer()** 
     * gets the Organizer object who organized this tournament
-    * returns [Organizer](#organizer)
+    * returns [Organizer](https://github.com/BrandonCookeDev/smashgg.js/wiki/Organizer)
 * **getContactInfo()** 
     * gets the contact info of the organizer
     * returns string | null
