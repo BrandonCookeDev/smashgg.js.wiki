@@ -9,7 +9,7 @@ A Standing is an individual entrant's placement in a given Event.
 * **placement**
     * number
 * **entrant**
-    * [Entrant](#entrant)
+    * [Entrant](https://github.com/BrandonCookeDev/smashgg.js/wiki/Entrant)
 
 ### Methods
 
