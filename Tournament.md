@@ -65,7 +65,7 @@ Tournament(
             * shorthand or tournament slug-name in smashgg
                 * ceo-2016 or function-1-recursion-regional
                 * shorthand: to12 instead of tipped-off-12-presented-by-the-lab-gaming-center
-    * returns Promise<Tournament>
+    * returns Promise<[Tournament]((https://github.com/BrandonCookeDev/smashgg.js/wiki/Tournament)>
 
 * **async getById(id)**
     * get a tournament object
@@ -73,7 +73,7 @@ Tournament(
         * id
             * number
             * numeric identifier of the tournament
-    * returns Promise<Tournament>
+    * returns Promise<[Tournament](https://github.com/BrandonCookeDev/smashgg.js/wiki/Tournament)>
 
 * **async searchAttendees(smashtag)**
     * get a list of Attendees that contain the given smashtag in their gamertag
@@ -81,7 +81,7 @@ Tournament(
         * smashtag
             * string
             * the smashtag you are searching for, or a subset of characters from it
-    * returns a Promise resolving a List of [Attendee](#attendee) objects, or null if no match
+    * returns a Promise resolving a List of [Attendee](https://github.com/BrandonCookeDev/smashgg.js/wiki/Attendee) objects, or null if no match
 
 * **async searchAttendeesBySponsorTag(sponsorTag)**
     * get a list of Attendees that contain the given sponsor tag in their profile
@@ -89,7 +89,7 @@ Tournament(
         * sponsorTag
             * string
             * the sponsor tag you are searching for, or a subset of characters from it
-    * returns a Promise resolving a List of [Attendee](#attendee) objects, or null if no match
+    * returns a Promise resolving a List of [Attendee](https://github.com/BrandonCookeDev/smashgg.js/wiki/Attendee) objects, or null if no match
 
 ### Methods
 * **getId()** 
@@ -152,12 +152,12 @@ Tournament(
 
 * **getEvents()** 
     * aggregates all of the Event objects belonging to the tournament 
-    * return Promise<[Event](#event)[]>
+    * return Promise<[Event](https://github.com/BrandonCookeDev/smashgg.js/wiki/Event)[]>
 * **getPhases()** 
     * aggregates all the Phase objects belonging to the tournament
-    * return Promise<[Phase](#phase)[]>
+    * return Promise<[Phase](https://github.com/BrandonCookeDev/smashgg.js/wiki/Phase)[]>
 * **getPhaseGroups()** 
     * aggregates all the PhaseGroup objects belonging to the tournament
-    * return Promise<[PhaseGroup](#phasegroup)[]>
+    * return Promise<[PhaseGroup](https://github.com/BrandonCookeDev/smashgg.js/wiki/PhaseGroup)[]>
 
 ----
