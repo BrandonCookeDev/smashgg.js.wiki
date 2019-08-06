@@ -50,10 +50,10 @@ Tournament(
     * string | null
     * timezone of the location of the tournament
 * **venue** 
-    * [Venue](#venue)
+    * [Venue](https://github.com/BrandonCookeDev/smashgg.js/wiki/Venue)
     * contains information about the Venue (see Venue docs) 
 * **organizer** 
-    * [Organizer](#organizer)
+    * [Organizer](https://github.com/BrandonCookeDev/smashgg.js/wiki/Organize)
     * contains information about the Organizer (see Organizer docs)
 
 ### Statics
