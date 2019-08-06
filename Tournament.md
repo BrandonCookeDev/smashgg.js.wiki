@@ -53,7 +53,7 @@ Tournament(
     * [Venue](https://github.com/BrandonCookeDev/smashgg.js/wiki/Venue)
     * contains information about the Venue (see Venue docs) 
 * **organizer** 
-    * [Organizer](https://github.com/BrandonCookeDev/smashgg.js/wiki/Organize)
+    * [Organizer](https://github.com/BrandonCookeDev/smashgg.js/wiki/Organizer)
     * contains information about the Organizer (see Organizer docs)
 
 ### Statics
