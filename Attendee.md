@@ -64,7 +64,7 @@ Attendee(
     * get the true/false value of if this Attendee is verified
     * returns boolean | null
 * **getPlayerId()**
-    * get the numeric identifier of the associated [User](#user) object
+    * get the numeric identifier of the associated [User](https://github.com/BrandonCookeDev/smashgg.js/wiki/User) object
     * returns number | null
 * **getPhoneNumber()**
     * get the phone number of the Attendee
@@ -103,14 +103,14 @@ Attendee(
     * get a list of connected accounts to this Attendee
     * returns object | null
 * **async getUserAccount()**
-    * get the corresponding smash.gg [User](#user) object associated with this Attendee
-    * returns Promise resolving [User](#user)
+    * get the corresponding smash.gg User object associated with this Attendee
+    * returns Promise resolving [User](https://github.com/BrandonCookeDev/smashgg.js/wiki/User)
 * **async getEnteredPhases()**
     * get list of Phases that this Attendee entered
-    * returns Promise resolving a list of [Phase](#phase) objects
+    * returns Promise resolving a list of [Phase](https://github.com/BrandonCookeDev/smashgg.js/wiki/Phase) objects
 * **async getEnteredPhaseGroups()**
     * get list of Phase Groups that this Attendee entered
-    * returns Promise resolving a list of [PhaseGroup](#phasegroup) objects
+    * returns Promise resolving a list of [PhaseGroup](https://github.com/BrandonCookeDev/smashgg.js/wiki/PhaseGroup) objects
 
 ### AttendeeOptions
 ```js
