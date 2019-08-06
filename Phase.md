@@ -67,41 +67,41 @@ Phase(
 
 * **getPhaseGroups()**
     * gets the phase groups belonging to this phase
-    * returns: Promise<[PhaseGroup](#phasegroup)[]>
+    * returns: Promise<[PhaseGroup](https://github.com/BrandonCookeDev/smashgg.js/wiki/PhaseGroup)[]>
 * **getEntrants(options: IEntrant.EntrantOptions)**
     * gets the tournament attendees who competed in this phase
     * parameters
         * options
-            * [EntrantOptions](#entrantoptions)
+            * [EntrantOptions](https://github.com/BrandonCookeDev/smashgg.js/wiki/Entrant#entrantoptions)
             * series of options for the return set of Entrants
-    * returns Promise<[Entrant](#entrant)[]>
+    * returns Promise<[Entrant](https://github.com/BrandonCookeDev/smashgg.js/wiki/Entrant)[]>
 * **getSets(options: IGGSet.SetOptions)**
     * gets the tournament sets that occurred in this phase
     * parameters
         * options
-            * [SetOptions](#setoptions)
+            * [SetOptions](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet#setoptions)
             * series of options for the return set of GGSet
-    * returns Promise<[GGSet](#ggset)[]>
+    * returns Promise<[GGSet](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet)[]>
 * **getIncompleteSets(options: IGGSet.SetOptions)**
     * gets the tournament sets that occurred in this phase which are not completed
     * parameters
         * options
-            * [SetOptions](#setoptions)
+            * [SetOptions](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet#setoptions)
             * series of options for the return set of GGSet
-    * returns Promise<[GGSet](#ggset)[]>
+    * returns Promise<[GGSet](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet)[]>
 * **getCompleteSets(options: IGGSet.SetOptions)**
     * gets the tournament sets that occurred in this phase which are completed    
     * parameters
         * options
-            * [SetOptions](#setoptions)
+            * [SetOptions](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet#setoptions)
             * series of options for the return set of GGSet
-    * returns Promise<[GGSet](#ggset)[]>
+    * returns Promise<[GGSet](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet)[]>
 * **getSetsXMinutesBack(minutesBack: number, options: IGGSet.SetOptions)**
     * gets the tournament sets that occurred in this phase which were completed x minutes ago
     * parameters
         * options
-            * [SetOptions](#setoptions)
+            * [SetOptions](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet#setoptions)
             * series of options for the return set of GGSet
-    * returns Promise<[GGSet](#ggset)[]>
+    * returns Promise<[GGSet](https://github.com/BrandonCookeDev/smashgg.js/wiki/GGSet)[]>
 
 ----
